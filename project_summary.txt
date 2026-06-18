@@ -1,0 +1,14 @@
+Project Title:
+E-Commerce Order Fulfillment Delay Analytics
+
+Problem:
+Frequent delivery delays in e-commerce supply chains negatively affect customer satisfaction and increase operational cost.
+
+Approach:
+Created relational database using SQL.
+Integrated multiple datasets.
+Performed analytical SQL queries.
+Generated visual insights.
+
+Outcome:
+Identified key operational bottlenecks causing delivery delays and generated actionable business recommendations.
